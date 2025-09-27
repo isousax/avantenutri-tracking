@@ -1,0 +1,19 @@
+{
+	"$schema": "node_modules/wrangler/config-schema.json",
+	"name": "avantenutri-tracking",
+	"main": "src/index.ts",
+	"compatibility_date": "2025-09-26",
+	"observability": {
+		"enabled": true
+	},
+	"vars": {
+		"SITE_DNS": "https://avantenutri.vercel.app",
+	},
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_name": "avantenutri_db",
+			"database_id": "a181936f-ca8e-47fa-b3cc-0dc3153e6f69"
+		}
+	],
+}
